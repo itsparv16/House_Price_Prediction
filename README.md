@@ -29,7 +29,7 @@ after performing data preprocessing and feature engineering.
 
 ## Project Files
 
--   `house_price_prediction.py` -- Main Python program
+-   `House_Price_Prediction.py` -- Main Python program
 -   `dataset.csv` -- Dataset used for training
 -   Model output files (if included)
 
